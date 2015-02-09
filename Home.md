@@ -1,1 +1,1 @@
-Welcome to the SplitterItemsControl wiki!
+asdfasdf
